@@ -1,0 +1,29 @@
+Setelah buka ubuntunya
+
+Pertama IP link CAN
+    sudo ip link set can0 up type can bitrate 500000
+
+Kemudian liat apakah led pada usbcan berkedip cepat
+lalu crosscheck dengan Display all CAN messages
+    candump -td -a can0 
+
+jika sudah ada data maka bisa run ambil data menggunakan karimun.py
+    python3 karimun.py 
+run di directory yang sesuai
+
+saat program sudah di jalankan maka otomatis save data ke csv
+
+jika sudah selesai ambil data tekan ctrl+c untuk matikan program
+
+lalu plot data csv menggunakan program python plot.py
+    python3 plot.py
+run di directory yang sesuai
+
+Notes:
+Nama file csvnya bisa diganti-ganti
+
+Jika ingin lebih gampang bisa ditambahkan program keyboard 
+misal tekan m untuk mulai ambil data
+dan tekan s untuk stop ambil data serta close program
+
+(tanya gpt / gemini ae mas mager aku wakaka)

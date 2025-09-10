@@ -1,0 +1,21 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../workspace_1.14.0/eps_mri"
+		},
+		{
+			"path": "../workspace_1.14.0/ecu_mri"
+		},
+		{
+			"path": "../workspace_1.14.0/speedometer_mri"
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"tensor": "c"
+		}
+	}
+}
